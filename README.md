@@ -4,8 +4,6 @@ It is a lightweight multifunctional toolbox.
 
 ```bash
 
-./ynd compress -i file.txt
-
 # View Global Help
 tooly --help
 
